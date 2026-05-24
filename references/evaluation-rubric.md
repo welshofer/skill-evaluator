@@ -2,6 +2,16 @@
 
 Scoring criteria for each dimension, derived from Anthropic's "The Complete Guide to Building Skills for Claude" and "Building Effective Agents" engineering blog post.
 
+## Contents
+1. [Frontmatter Quality (25%)](#1-frontmatter-quality-25-weight)
+2. [Instruction Clarity (20%)](#2-instruction-clarity-20-weight)
+3. [Progressive Disclosure (15%)](#3-progressive-disclosure-15-weight)
+4. [Composability (10%)](#4-composability-10-weight)
+5. [Error Handling & Verification (10%)](#5-error-handling--verification-10-weight)
+6. [Examples & Documentation (10%)](#6-examples--documentation-10-weight)
+7. [Agentic Design Alignment (10%)](#7-agentic-design-alignment-10-weight)
+8. [Verdict Thresholds](#verdict-thresholds)
+
 ---
 
 ## 1. Frontmatter Quality (25% weight)

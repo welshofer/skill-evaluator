@@ -7,7 +7,7 @@ Use this exact structure for the output file:
 
 > Evaluated: {date}
 > Evaluator: Claude Skill Evaluator
-> Target platform: {Claude Code | Claude Desktop / claude.ai | Both}
+> Target platform: {Claude Code | Claude Desktop / claude.ai | Both} ({inferred | stated by user} — {reasoning, e.g. "frontmatter contains argument-hint, allowed-tools"})
 > Guidance: Anthropic Skill-Building Guide + Building Effective Agents
 
 ---
